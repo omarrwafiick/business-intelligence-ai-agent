@@ -1,5 +1,5 @@
-import { AgentTool } from "../interfaces/agentTool.interface.js";
-import { ChatMessage, LLMProvider, ToolDefinition } from "../interfaces/llmProvider.interface.js";
+import { AgentTool } from "../../interfaces/agentTool.interface.js";
+import { ChatMessage, LLMProvider, ToolDefinition } from "../../interfaces/llmProvider.interface.js";
 
 export class Agent {
   private readonly toolMap: Map<string, AgentTool>;

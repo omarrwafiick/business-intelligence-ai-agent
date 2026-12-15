@@ -1,0 +1,10 @@
+FR-04: Business analysis
+The system shall support:
+- Market analysis.
+- Target audience analysis.
+- Competitor analysis.
+- Financial feasibility.
+- Operational feasibility.
+- Risk assessment.
+- Business model evaluation.
+Initially, some analyses will be based on user-provided information and deterministic calculations. External market research will be added later.

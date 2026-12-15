@@ -1,5 +1,5 @@
 import { WeatherTool } from "./config/tools/whetherTool.js";
-import { Agent } from "./services/agent.js";
+import { Agent } from "./core/agent/agent.js";
 import { OpenRouterProvider } from "./services/openrouter.js";
 import { ConsolePrompt } from "./UI/console/consolePrompt.js";
 

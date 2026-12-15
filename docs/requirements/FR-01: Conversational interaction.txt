@@ -1,0 +1,8 @@
+FR-01: Conversational interaction
+The system shall:
+1. Allow users to start a conversation with the agent.
+2. Maintain conversation history throughout the session.
+3. Understand natural-language project descriptions.
+4. Support follow-up questions.
+5. Ask clarifying questions when information is insufficient.
+6. Avoid repeatedly asking questions that have already been answered.
