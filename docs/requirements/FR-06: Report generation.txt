@@ -1,0 +1,11 @@
+FR-06: Report generation
+The agent shall generate a structured report containing:
+- Executive summary.
+- Project overview.
+- Market assessment.
+- Financial assessment.
+- Operational assessment.
+- Risk analysis.
+- Key assumptions.
+- Recommendations.
+- Information gaps.

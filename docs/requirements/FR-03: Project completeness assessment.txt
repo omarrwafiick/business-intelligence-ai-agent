@@ -1,0 +1,10 @@
+FR-03: Project completeness assessment
+Before performing the feasibility study, the agent shall:
+1. Evaluate whether sufficient project information exists.
+2. Identify missing critical information.
+3. Ask relevant follow-up questions.
+4. Identify contradictory answers.
+5. Allow users to correct previously supplied information.
+For example:
+
+If the user provides an investment budget but no estimated operating costs, the agent should recognize that a reliable profitability assessment cannot yet be performed.

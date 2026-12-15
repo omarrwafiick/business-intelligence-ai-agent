@@ -1,0 +1,21 @@
+FR-02: Project information collection
+The agent shall collect structured information about the proposed project.
+Information	Example
+Project name	Coffee Shop
+Industry	Food & Beverage
+Location	Alexandria, Egypt
+Business model	Direct sales
+Target customers	University students and employees
+Initial investment	1,000,000 EGP
+Revenue model	Product sales
+Operating expenses	Rent, salaries, utilities
+Project objectives	Generate monthly profit
+Expected timeline	6 months
+Not every field must be available at the beginning.
+
+The agent should maintain a distinction between:
+- Provided information.
+- Estimated information.
+- Missing information.
+- Verified external information.
+This distinction is extremely important. An assumption should never silently become a fact.

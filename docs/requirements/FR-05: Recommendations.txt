@@ -1,0 +1,8 @@
+FR-05: Recommendations
+The agent shall:
+1. Identify strengths and weaknesses.
+2. Explain identified risks.
+3. Highlight unrealistic assumptions.
+4. Suggest improvements.
+5. Identify additional information needed.
+6. Provide recommendations supported by findings.
